@@ -5,7 +5,7 @@ A modern, responsive portfolio website showcasing web development skills and pro
 ## 🚀 Live Demo
 
 **GitHub Repository:** [https://github.com/BH69/html-portfolio](https://github.com/BH69/html-portfolio)  
-**Live Website:** [https://bh69.github.io/html-portfolio/](https://bh69.github.io/html-portfolio/)
+**Live Website:** https://github.com/YourDodgeeee/html-portfolio
 
 ## 📋 Features
 
@@ -202,5 +202,6 @@ This project is open source and available under the MIT License.
 ---
 
 **Built with ❤️ using semantic HTML5, modern CSS3, and vanilla JavaScript**
+
 
 *Last Updated: December 2025*
